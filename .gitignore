@@ -1,0 +1,11 @@
+# Build outputs
+dist/
+src/app.ico
+
+# Local logs & temp files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
